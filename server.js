@@ -18,9 +18,10 @@ function createServer() {
     if (path === '/health') return send(200, { status: 'ok' });
     if (path === '/') return send(200, {
       service: 'Granny and Buddy Automation',
-      mode: 'foundation-only',
+      mode: 'approval-only-offline',
       publishing: 'disabled',
-      configuredIntegrations: []
+      configuredIntegrations: [],
+      offlineWorkflow: 'draft-approve-export'
     });
     return send(404, { error: 'Not found' });
   });

@@ -7,3 +7,7 @@ node_modules/
 *.log
 coverage/
 .DS_Store
+
+# Locally generated draft artifacts (may contain private business data).
+drafts/
+handoffs/

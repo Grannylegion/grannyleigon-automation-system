@@ -22,7 +22,7 @@ test('status confirms publishing and integrations are disabled', async () => {
   const r = await fetch(url + '/');
   assert.equal(r.status, 200);
   const data = await r.json();
-  assert.equal(data.mode, 'foundation-only');
+  assert.equal(data.mode, 'approval-only-offline');
   assert.equal(data.publishing, 'disabled');
   assert.deepEqual(data.configuredIntegrations, []);
 });

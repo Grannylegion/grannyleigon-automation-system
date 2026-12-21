@@ -1,0 +1,9 @@
+{
+  "name": "Example lint remover",
+  "source": "https://example.com/demo-product",
+  "observedClaim": "DEMONSTRATION ONLY: an example listing describes a reusable lint-removal tool.",
+  "limitation": "This is a fictional example, not verified product evidence.",
+  "checkedOn": "2026-12-01",
+  "commercialRelationship": "unknown",
+  "testStatus": "not-personally-tested"
+}
